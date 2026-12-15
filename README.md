@@ -1,5 +1,7 @@
 ### About This Portfolio
 
-My GitHub portfolio is a work in progress. Much of my professional research involves confidential, proprietary, or client-owned data and code that cannot be shared publicly. As a result, I am gradually adapting selected projects for public demonstration using synthetic or publicly available datasets.
+I am a bilingual applied research scientist and data scientist with 11+ years of experience solving complex problems across technology, education, business, and workforce development.
 
-These projects showcase my statistical methods, programming skills, and research workflows, but represent only a portion of my broader research experience. Where synthetic data are used, the results are illustrative and should not be interpreted as empirical findings from the original research.
+My expertise combines advanced statistical modeling, behavioral research, measurement, mixed-methods research, and data strategy. I specialize in translating ambiguous questions into rigorous research designs, reproducible analytical workflows, and actionable recommendations.
+
+This portfolio showcases selected research and data science workflows using public and synthetic datasets. Proprietary research data and confidential code from previous professional engagements are not shared.
